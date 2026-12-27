@@ -1,10 +1,10 @@
-package aman.example.interceptor;
+package aman.example.apoIntroductionDemo;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class InterceptorApplicationTests {
+class ApoIntroductionDemoApplicationTests {
 
 	@Test
 	void contextLoads() {
